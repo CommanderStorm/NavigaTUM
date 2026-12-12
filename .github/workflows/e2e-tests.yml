@@ -139,7 +139,7 @@ jobs:
       fail-fast: false
       matrix:
         browser: [chromium]
-        subsystem: [main, search, navigation, details, calendar-about, map]
+        subsystem: [main, search, navigation, details, calendar-about, map, chunk-reload]
 
     steps:
       - name: Checkout code
